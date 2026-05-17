@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Both",
+    "Projects": [
+      {
+        "Path": "MulticastSender\\MulticastSender.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "MulticastReceiver\\MulticastReceiver.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

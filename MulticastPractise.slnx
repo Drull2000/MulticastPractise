@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MulticastReceiver/MulticastReceiver.csproj" />
+  <Project Path="MulticastSender/MulticastSender.csproj" />
+</Solution>
